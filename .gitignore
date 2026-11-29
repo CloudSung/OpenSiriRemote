@@ -1,0 +1,15 @@
+# Public source allowlist. Unknown files are private by default.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/docs/
+/docs/*
+!/docs/CHARGING.md
+!/docs/DEVELOPMENT.md
+!/firmware/
+/firmware/*
+!/firmware/RemoteBridge/
+/firmware/RemoteBridge/*
+!/firmware/RemoteBridge/RemoteBridge.ino
+!/firmware/RemoteBridge/local_config.example.h
